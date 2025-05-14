@@ -76,7 +76,7 @@ const displayWeatherNode = new Node({
 
 * 工作流编译时，判断上一个节点的 outputSchema 和下一个节点的 inputSchema 是否一致判断来是否符合连接规范
 * 工作流运行时，对输入输出参数进行参数校验
-* 大模型调用工具（funtion call 或者 MCP）的参数文档
+* 生成大模型调用工具（funtion call 或者 MCP）的参数文档
 
 编译时的时候因为还没有实际参数，是直接通过 `schema` 对象是否同一个引用（`===`）来判断输出输出类型一致。所以不能通过重新同样的定义 `schema` 进行匹配，即使它们的校验规则相同，例如：
 
@@ -92,6 +92,9 @@ const displayWeatherNode = new Node({
   outputSchema: htmlSchema,
 })
 ```  
+
+#### Workflow
+...
 
 ### 1.2. 实体设计
 
